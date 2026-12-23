@@ -1,5 +1,5 @@
 {
-    "model_name": "10 Fitur - Random Forest",
+    "model_name": "Preprocessing - Random Forest (Full Fitur + Hybrid Balancing)",
     "target": "ingin_pindah_kerja",
     "features": [
         {
